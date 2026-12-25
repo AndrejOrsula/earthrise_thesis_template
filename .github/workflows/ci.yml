@@ -133,7 +133,7 @@ jobs:
       - *build-site
 
       - name: Upload the site
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist
       - name: Deploy the site to GitHub Pages
